@@ -70,9 +70,13 @@ pages["work/oracle.html"]=shell("Oracle Health",case("Oracle Health",
 <p>I rebuilt the team around the clinician’s journey instead of the pattern list. Six segments, each with a lead designer and research partner who own their segment, end to end. We called ourselves Experience Core.</p>
 <p>The team runs on six habits. Concepts, components, and guidelines define what we make. Cadence, governance, and evangelism define how we work. Guidance lives where the work lives, not in redlines, but in a living, coded reference app.</p>'''),
  # ------------------------------------------------------------ patient timeline
- (video("../img/oracle/flowsheet.mp4","../img/oracle/flowsheet-poster.jpg","The Flowsheet: open a hospital stay, fold a group of results away, endorse what is new, and scrub back through the year."),
+ (video("../img/oracle/flowsheet.mp4","../img/oracle/flowsheet-poster.jpg","The Flowsheet: open a hospital stay, fold a group of results away, endorse what is new, scrub back through the year, and narrow the window to the months that matter."),
   '''<h2>The patient timeline</h2>
 <p>Every result a clinician looks at sits somewhere in time. The Flowsheet puts that time on one axis: a scrubber across the top that shows where the data is, columns beneath it that open and close by stay, and a pinned column for what has arrived since the last look.</p>'''),
+ # ------------------------------------------------------------ nurse organizer
+ (video("../img/oracle/organizer.mp4","../img/oracle/organizer-poster.jpg","The Nurse Organizer: filter the list to who needs attention now, complete a task from the timeline, and keep the open charts close."),
+  '''<h2>The nurse’s shift</h2>
+<p>A nurse’s day is a list of patients and a clock. The Nurse Organizer puts the two side by side: assigned patients on the left, the hours of the shift on the right, and every scheduled task sitting in the hour it is due. The summary line across the top doubles as a filter, so the one patient with critical vitals is a click away.</p>'''),
  # ------------------------------------------------------------ case 3
  (img("../img/oracle/ai-ux-platform.png","The platform, end to end: intent in, guidelines and context pulled from the design system, a spec and a working prototype out, triaged to the right team.",href="../img/oracle/ai-ux-platform.png"),
   '''<h2>From intent to working code</h2>
