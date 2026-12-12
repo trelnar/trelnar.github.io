@@ -58,17 +58,17 @@ pages["work/oracle.html"]=shell("Oracle Health",case("Oracle Health",
 <p>I joined Oracle Health to lead the design of the core task-management experience for an AI-native EHR. It started with ambulatory clinical workflows and grew into one universal pattern for every role across the whole product. Out of that work I formed Experience Core, our platform design team, and built its AI workflows with engineering, which took concept-to-testable-prototype from weeks to days. This work has resulted in <mark>nine AI patent applications I am a named inventor on.</mark></p>
 <p class="caveat">Most of this is unreleased, so the cases are told through method and diagrams.</p>''',
  "2024 to present","oracle",[
- # ------------------------------------------------------------ case 1
- (img("../img/oracle/action-list.png","From many disparate views, into one."),
-  '''<h2>From Inbox to Action List</h2>
-<p>What started as a fix for the clinician inbox is now Oracle Health’s universal work list pattern across the entire EHR platform: every role, every workflow, from ambulatory, acute, patient administration, rev cycle and reimbursements. One place to see the work and do it, instead of a different queue in every corner of the product.</p>
-<p><em>Public release of this experience is set for Oracle Health Summit, Q1 2027.</em></p>'''),
  # ------------------------------------------------------------ case 2
  (video("../img/oracle/journey.mp4","../img/oracle/journey-poster.jpg","Thirty-four patterns across hundreds of layouts, grouped by where they sit in the clinician’s journey. The team is organized the same way."),
   '''<h2>Experience Core</h2>
 <p>Oracle Health already had a patterns team and a shared goal of one design language: thirty-four patterns across hundreds of layouts. What it lacked was structure: several managers, no single thread of ownership.</p>
 <p>I rebuilt the team around the clinician’s journey instead of the pattern list. Six segments, each with a lead designer and research partner who own their segment, end to end. We called ourselves Experience Core.</p>
 <p>The team runs on six habits. Concepts, components, and guidelines define what we make. Cadence, governance, and evangelism define how we work. Guidance lives where the work lives, not in redlines, but in a living, coded reference app.</p>'''),
+ # ------------------------------------------------------------ case 1
+ (img("../img/oracle/action-list.png","From many disparate views, into one."),
+  '''<h2>From Inbox to Action List</h2>
+<p>What started as a fix for the clinician inbox is now Oracle Health’s universal work list pattern across the entire EHR platform: every role, every workflow, from ambulatory, acute, patient administration, rev cycle and reimbursements. One place to see the work and do it, instead of a different queue in every corner of the product.</p>
+<p><em>Public release of this experience is set for Oracle Health Summit, Q1 2027.</em></p>'''),
  # ------------------------------------------------------------ patterns at work
  (video("../img/oracle/patterns.mp4","../img/oracle/patterns-poster.jpg","A few of the interaction types the platform supports, cut together. Every control and behavior comes from the same core."),
   '''<h2>Patterns at work</h2>
