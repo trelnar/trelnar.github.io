@@ -77,6 +77,10 @@ pages["work/oracle.html"]=shell("Oracle Health",case("Oracle Health",
  (video("../img/oracle/organizer.mp4","../img/oracle/organizer-poster.jpg","The Nurse Organizer: filter the list to who needs attention now, complete a task from the timeline, and keep the open charts close."),
   '''<h2>The nurse’s shift</h2>
 <p>A nurse’s day is a list of patients and a clock. The Nurse Organizer puts the two side by side: assigned patients on the left, the hours of the shift on the right, and every scheduled task sitting in the hour it is due. The summary line across the top doubles as a filter, so the one patient with critical vitals is a click away.</p>'''),
+ # ------------------------------------------------------------ digital body
+ (video("../img/oracle/body.mp4","../img/oracle/body-poster.jpg","Assessments on the digital body: turn the model, zoom to a wound, open its record, reset the view, and sign."),
+  '''<h2>The digital body</h2>
+<p>Wounds, lines, and devices live on the patient, so the chart puts them on a body. A 3D model sits inside the assessment, each finding pinned where it is, and the record beside it opens from the pin. Turning and zooming the model is how a nurse gets to the spot, and signing happens without leaving the chart.</p>'''),
  # ------------------------------------------------------------ case 3
  (img("../img/oracle/ai-ux-platform.png","The platform, end to end: intent in, guidelines and context pulled from the design system, a spec and a working prototype out, triaged to the right team.",href="../img/oracle/ai-ux-platform.png"),
   '''<h2>From intent to working code</h2>
