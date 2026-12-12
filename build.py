@@ -64,15 +64,15 @@ pages["work/oracle.html"]=shell("Oracle Health",case("Oracle Health",
 <p>What started as a fix for the clinician inbox is now Oracle Health’s universal work list pattern across the entire EHR platform: every role, every workflow, from ambulatory, acute, patient administration, rev cycle and reimbursements. One place to see the work and do it, instead of a different queue in every corner of the product.</p>
 <p><em>Public release of this experience is set for Oracle Health Summit, Q1 2027.</em></p>'''),
  # ------------------------------------------------------------ case 2
- (video("../img/oracle/journey.mp4","../img/oracle/journey-poster.jpg","Thirty-four patterns, grouped by where they sit in the clinician’s journey. The team is organized the same way."),
+ (video("../img/oracle/journey.mp4","../img/oracle/journey-poster.jpg","Thirty-four primary patterns, each with variations by role and user, grouped by where they sit in the clinician’s journey. The team is organized the same way."),
   '''<h2>Experience Core</h2>
-<p>Oracle Health already had a patterns team and a shared goal of one design language. What it lacked was structure: thirty-four patterns, several managers, no single thread of ownership.</p>
+<p>Oracle Health already had a patterns team and a shared goal of one design language: thirty-four primary patterns, each with many use cases that vary by role and user. What it lacked was structure: several managers, no single thread of ownership.</p>
 <p>I rebuilt the team around the clinician’s journey instead of the pattern list. Six segments, each with a lead designer and research partner who own their segment, end to end. We called ourselves Experience Core.</p>
 <p>The team runs on six habits. Concepts, components, and guidelines define what we make. Cadence, governance, and evangelism define how we work. Guidance lives where the work lives, not in redlines, but in a living, coded reference app.</p>'''),
  # ------------------------------------------------------------ patterns at work
- (video("../img/oracle/patterns.mp4","../img/oracle/patterns-poster.jpg","Three screens from the chart, cut together: the Flowsheet, the Nurse Organizer, and the digital body. Every control in them comes from the same core."),
+ (video("../img/oracle/patterns.mp4","../img/oracle/patterns-poster.jpg","A few of the interaction types the platform supports, cut together. Every control and behavior comes from the same core."),
   '''<h2>Patterns at work</h2>
-<p>Fifteen seconds across three screens of the chart: a Flowsheet that scrubs a year of results, a nurse’s shift laid out by the hour, and wounds pinned to a digital body. The Experience Core team supported thousands of components and dozens of patterns behind screens like these, built on three of its pillars: core concepts, core components, and core patterns. Design wrote the skills that keep style consistent and the handoff specs that let engineering take the work up without friction.</p>'''),
+<p>Scrubbing a timeline, filtering a list, expanding a column, pinning a finding to a body, speaking a note: a clinician’s day asks for every kind of interaction, and the platform has to support all of them in every role. The Experience Core team supported thousands of components and dozens of patterns across it, built on three of its pillars: core concepts, core components, and core patterns. Design wrote the skills that keep style consistent and the handoff specs that let engineering take the work up without friction.</p>'''),
  # ------------------------------------------------------------ case 3
  (img("../img/oracle/ai-ux-platform.png","The platform, end to end: intent in, guidelines and context pulled from the design system, a spec and a working prototype out, triaged to the right team.",href="../img/oracle/ai-ux-platform.png"),
   '''<h2>From intent to working code</h2>
