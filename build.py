@@ -64,9 +64,9 @@ pages["work/oracle.html"]=shell("Oracle Health",case("Oracle Health",
 <p>What started as a fix for the clinician inbox is now Oracle Health’s universal work list pattern across the entire EHR platform: every role, every workflow, from ambulatory, acute, patient administration, rev cycle and reimbursements. One place to see the work and do it, instead of a different queue in every corner of the product.</p>
 <p><em>Public release of this experience is set for Oracle Health Summit, Q1 2027.</em></p>'''),
  # ------------------------------------------------------------ case 2
- (video("../img/oracle/journey.mp4","../img/oracle/journey-poster.jpg","Thirty-four primary patterns, each with variations by role and user, grouped by where they sit in the clinician’s journey. The team is organized the same way."),
+ (video("../img/oracle/journey.mp4","../img/oracle/journey-poster.jpg","Thirty-four patterns across hundreds of layouts, grouped by where they sit in the clinician’s journey. The team is organized the same way."),
   '''<h2>Experience Core</h2>
-<p>Oracle Health already had a patterns team and a shared goal of one design language: thirty-four primary patterns, each with many use cases that vary by role and user. What it lacked was structure: several managers, no single thread of ownership.</p>
+<p>Oracle Health already had a patterns team and a shared goal of one design language: thirty-four patterns across hundreds of layouts. What it lacked was structure: several managers, no single thread of ownership.</p>
 <p>I rebuilt the team around the clinician’s journey instead of the pattern list. Six segments, each with a lead designer and research partner who own their segment, end to end. We called ourselves Experience Core.</p>
 <p>The team runs on six habits. Concepts, components, and guidelines define what we make. Cadence, governance, and evangelism define how we work. Guidance lives where the work lives, not in redlines, but in a living, coded reference app.</p>'''),
  # ------------------------------------------------------------ patterns at work
